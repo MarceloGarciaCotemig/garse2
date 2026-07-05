@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GarsE - Cadastro</title>
+<link rel="stylesheet" href="cadastro.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo-wrapper">
+      <a href="index.html"><img src="https://www.figma.com/api/mcp/asset/8cc27894-b2f1-4c2b-b6b2-481ae6ec1e0f" alt="Logo GarsE" class="logo"></a>
+    </div>
+    <nav class="nav">
+      <a href="quem.html">Quem somos</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="contato.html">Contato</a>
+      <a href="cadastro.html">Cadastro</a>
+    </nav>
+    <div class="header-icons">
+      <div class="search-box">
+        <img src="https://www.figma.com/api/mcp/asset/48872e18-2349-4376-8d6d-92420fe2a948" alt="Buscar">
+      </div>
+      
+      <img src="https://www.figma.com/api/mcp/asset/48730ff4-1ccb-4cf7-bbc1-f706d7cc92b9" alt="Carrinho" class="icon-img icon-img--cart">
+    </div>
+  </header>
+
+  <section class="auth">
+
+    <div class="auth-column">
+      <h1 class="auth-title">Cadastro</h1>
+
+      <form class="auth-form">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="primeiro-nome">PRIMEIRO NOME</label>
+            <input type="text" id="primeiro-nome" name="primeiro-nome">
+          </div>
+          <div class="form-field">
+            <label for="ultimo-nome">ÚLTIMO NOME</label>
+            <input type="text" id="ultimo-nome" name="ultimo-nome">
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="email-cadastro">EMAIL</label>
+          <input type="email" id="email-cadastro" name="email-cadastro">
+        </div>
+
+        <div class="form-field">
+          <label for="telefone">TELEFONE</label>
+          <input type="tel" id="telefone" name="telefone">
+        </div>
+
+        <div class="form-field">
+          <label for="cpf">CPF</label>
+          <input type="text" id="cpf" name="cpf">
+        </div>
+
+        <div class="form-field">
+          <label for="senha-cadastro">SENHA</label>
+          <input type="password" id="senha-cadastro" name="senha-cadastro">
+        </div>
+
+        <button type="submit" class="submit-btn submit-btn--green">CADASTRAR</button>
+      </form>
+    </div>
+
+    <div class="auth-column">
+      <h1 class="auth-title">Login</h1>
+
+      <form class="auth-form">
+        <div class="form-field">
+          <label for="email-login">EMAIL</label>
+          <input type="email" id="email-login" name="email-login">
+        </div>
+
+        <div class="form-field">
+          <label for="senha-login">SENHA</label>
+          <input type="password" id="senha-login" name="senha-login">
+        </div>
+
+        <button type="submit" class="submit-btn submit-btn--purple">LOGIN</button>
+      </form>
+    </div>
+
+  </section>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <img src="https://www.figma.com/api/mcp/asset/0a6200f2-8f0a-4b79-beca-e1e03681a62e" alt="Logo GarsE" class="footer-logo">
+      <p class="footer-description">Inspirada em aspectos de digicore e avant-garde.</p>
+    </div>
+
+    <hr class="footer-divider">
+
+    <nav class="footer-links">
+      <div class="footer-col">
+        <a href="#">Coleções</a>
+        <a href="#">Novidades</a>
+        <a href="#">Promoções</a>
+      </div>
+      <div class="footer-col">
+        <a href="#">Nossa História</a>
+        <a href="#">Nos contate</a>
+        <a href="#">Carreiras</a>
+      </div>
+      <div class="footer-col">
+        <a href="#">Entregas e devoluções</a>
+        <a href="#">Tabela de tamanhos</a>
+        <a href="#">Instruções de cuidado</a>
+        <a href="#">FAQ</a>
+      </div>
+    </nav>
+
+    <div class="footer-bottom">
+      <p>© 2026 GarsE. Todos direitos reservados.</p>
+      <div class="footer-legal">
+        <a href="#">Política de Privacidade</a>
+        <a href="#">Termos de Serviço</a>
+        <a href="#">Política de Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
